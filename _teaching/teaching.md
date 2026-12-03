@@ -8,6 +8,7 @@ author_profile: true
 ---
 
 **Conferences:** 
+2027: USENIX Security, IEEE EuroS&P, PETS
 
 2026: PETS, MLSys (Artifact)
 
