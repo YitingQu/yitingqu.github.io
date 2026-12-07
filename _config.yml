@@ -7,9 +7,9 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Yiting Qu(瞿艺婷)"
+title                    : "Yiting Qu"
 title_separator          : "-"
-name                     : &name "Yiting Qu(瞿艺婷)"
+name                     : &name "Yiting Qu"
 description              : &description "Postdoctoral Researcher at CISPA Helmholtz Center for Information Security"
 url                      : https://YitingQu.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
