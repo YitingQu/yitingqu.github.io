@@ -7,33 +7,57 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I am currently a postdoctoral researcher at [CISPA Helmholtz Center for Information Security](https://cispa.de/en
-). Before that, I earned my Ph.D. at CISPA in 2025, co-supervised by [Prof. Michael Backes](https://cispa.de/en/about/director-page
-) and [Prof. Yang Zhang](https://yangzhangalmo.github.io/). I obtained my master’s degree from Shanghai Jiao Tong University in 2021 and my bachelor’s degree from Shandong University in 2018.
+I am a postdoctoral researcher at [CISPA Helmholtz Center for Information Security](https://cispa.de/en). I earned my Ph.D. at CISPA in 2025, co-supervised by [Prof. Michael Backes](https://www.michaelbackes.org/en) and [Prof. Yang Zhang](https://yangzhangalmo.github.io/). I obtained my master’s degree from Shanghai Jiao Tong University in 2021 and my bachelor’s degree from Shandong University in 2018.
 
-My research interests lie in **trustworthy machine learning**, with a focus on the **safety and security risks of generative AI**. I work on understanding these risks, both unintentional and malicious, particularly in large generative models, and I actively develop mitigations to defend against the misuse of generative AI and the spread of harmful content across social media. Broadly, my recent work can be categorized into three main directions.
+My research focuses on **AI security and privacy**, with particular interests in  **generative AI safety** and **agentic AI security**. My work has been published at leading security conferences, including **IEEE S&P**, **ACM CCS**, and **USENIX Security**. It has been cited in government policy documents from **[U.S. NIST](https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf#page=61)**, **[Germany's BSI](https://arxiv.org/pdf/2406.04734v2#page=63)**, and **[UK DSIT](https://arxiv.org/pdf/2412.05282v2#page=102)**. UnsafeBench has also been adopted by **[Promptfoo](https://www.promptfoo.dev/docs/red-team/plugins/unsafebench/)**, **[OpenAI](https://www.promptfoo.dev/about/)**'s red-teaming platform. I serve on the program committees of **USENIX Security**, **IEEE EuroS&P**, and **PETS**.
 
-- **Understanding the Real-World Misuse of Generative AI**, such as AI-Generated [unsafe imagery](https://dl.acm.org/doi/10.1145/3576915.3616679), [optical illusions](https://openaccess.thecvf.com/content/ICCV2025/papers/Qu_Hate_in_Plain_Sight_On_the_Risks_of_Moderating_AI-Generated_ICCV_2025_paper.pdf), and [hate speech](https://www.usenix.org/system/files/usenixsecurity25-shen.pdf).
-- **Identifying and Mitigating Novel Security Risks of Generative AI**, including [implicit jailbreaking](https://www.usenix.org/system/files/usenixsecurity25-qu-yiting.pdf) and [prompt stealing attacks](https://www.usenix.org/conference/usenixsecurity24/presentation/shen-xinyue).
-- **Actively Mitigating the Risks of Harmful Media and Deepfakes**, such as [tracing online hateful memes](https://www.computer.org/csdl/proceedings-article/sp/2023/933600b348/1OXGSBKyJ6E), detecting [fake images](https://arxiv.org/abs/2511.00181) and [fake point clouds](https://dl.acm.org/doi/10.1145/3634737.3637645) to enhance content safety and media integrity.
+My previous work spans three directions:
 
-What's New
-======
+- **Harmful content and AI misuse:** [unsafe image generation](https://arxiv.org/abs/2305.13873) and hateful visual content.
+- **Model vulnerabilities and safety failures:** [prompt stealing](https://www.usenix.org/conference/usenixsecurity24/presentation/shen-xinyue) and [cross-modal safety gaps](https://www.usenix.org/system/files/usenixsecurity25-qu-yiting.pdf).
+- **Evaluation and media provenance:** [image-safety benchmarks](https://unsafebench.github.io/), [meme tracing](https://arxiv.org/abs/2610.19267), and synthetic media forensics.
+
+
+## Selected Publications
+
+<div class="selected-publications">
+  <article class="selected-publication">
+    <h3 class="selected-publication__title"><a href="https://arxiv.org/abs/2507.22617">Hate in Plain Sight: On the Risks of Moderating AI-Generated Hateful Illusions</a></h3>
+    <p class="selected-publication__meta"><span class="selected-publication__authors"><strong>Yiting Qu</strong>, Ziqing Yang, Yihan Ma, Michael Backes, Savvas Zannettou, Yang Zhang</span><span class="selected-publication__venue">ICCV 2025</span></p>
+  </article>
+  <article class="selected-publication">
+    <h3 class="selected-publication__title"><a href="https://arxiv.org/abs/2405.03486">UnsafeBench: Benchmarking Image Safety Classifiers on Real-World and AI-Generated Images</a></h3>
+    <p class="selected-publication__meta"><span class="selected-publication__authors"><strong>Yiting Qu</strong>, Xinyue Shen, Yixin Wu, Michael Backes, Savvas Zannettou, Yang Zhang</span><span class="selected-publication__venue">ACM CCS 2025</span></p>
+    <p class="selected-publication__note">{% include evidence-icon.html %}<span>Integrated into <a class="impact-entity" href="https://www.promptfoo.dev/docs/red-team/plugins/unsafebench/">Promptfoo</a> (<a class="impact-entity" href="https://www.promptfoo.dev/about/">under OpenAI</a>) as a multimodal red-teaming plugin.</span></p>
+  </article>
+  <article class="selected-publication">
+    <h3 class="selected-publication__title"><a href="https://www.usenix.org/system/files/usenixsecurity25-qu-yiting.pdf">Bridging the Gap in Vision Language Models in Identifying Unsafe Concepts Across Modalities</a></h3>
+    <p class="selected-publication__meta"><span class="selected-publication__authors"><strong>Yiting Qu</strong>, Michael Backes, Yang Zhang</span><span class="selected-publication__venue">USENIX Security 2025</span></p>
+  </article>
+  <article class="selected-publication">
+    <h3 class="selected-publication__title"><a href="https://www.usenix.org/conference/usenixsecurity24/presentation/shen-xinyue">Prompt Stealing Attacks Against Text-to-Image Generation Models</a></h3>
+    <p class="selected-publication__meta"><span class="selected-publication__authors">Xinyue Shen, <strong>Yiting Qu</strong>, Michael Backes, Yang Zhang</span><span class="selected-publication__venue">USENIX Security 2024</span></p>
+    <p class="selected-publication__note">{% include evidence-icon.html %}<span>Cited in <a class="impact-entity" href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2023.pdf#page=87">US NIST</a>’s adversarial machine learning taxonomy.</span></p>
+  </article>
+  <article class="selected-publication">
+    <h3 class="selected-publication__title"><a href="https://arxiv.org/abs/2305.13873">Unsafe Diffusion: On the Generation of Unsafe Images and Hateful Memes From Text-To-Image Models</a></h3>
+    <p class="selected-publication__meta"><span class="selected-publication__authors"><strong>Yiting Qu</strong>, Xinyue Shen, Xinlei He, Michael Backes, Savvas Zannettou, Yang Zhang</span><span class="selected-publication__venue">ACM CCS 2023</span></p>
+    <p class="selected-publication__note">{% include evidence-icon.html %}<span>Cited in AI safety reports from <a class="impact-entity" href="https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf#page=61">US NIST</a>, <a class="impact-entity" href="https://arxiv.org/pdf/2406.04734v2#page=63">Germany BSI</a>, and <a class="impact-entity" href="https://arxiv.org/pdf/2412.05282v2#page=102">UK DSIT</a>.</span></p>
+  </article>
+  <article class="selected-publication">
+    <h3 class="selected-publication__title"><a href="https://arxiv.org/abs/2212.06573">On the Evolution of (Hateful) Memes by Means of Multimodal Contrastive Learning</a></h3>
+    <p class="selected-publication__meta"><span class="selected-publication__authors"><strong>Yiting Qu</strong>, Xinlei He, Shannon Pierson, Michael Backes, Yang Zhang, Savvas Zannettou</span><span class="selected-publication__venue">IEEE S&amp;P 2023</span></p>
+  </article>
+</div>
+
+[View all publications](/publications/)
+
+## What's New
+
 - [2026.11] I have been invited to serve as a PC member for EuroS&P 2027.
-- [2026.08] Our paper titled "MemeTrace: A Multimodal LLM-Based Agent for Safety-Aware Meme Provenance Analysis" got accepted in EMNLP 2026!
+- [2026.08] Our paper [MemeTrace: A Multimodal LLM-Based Agent for Safety-Aware Meme Provenance Analysis](https://arxiv.org/abs/2610.19267) was accepted to Findings of EMNLP 2026.
 - [2026.08] Our reasoning trace extraction work is now available: [EchoCoT: Extracting Hidden Chain-of-Thought from Large Reasoning Models](https://arxiv.org/pdf/2608.20055)
 - [2026.06] I have been invited to serve as a PC member for USENIX 2027.
 - [2026.04] I have been invited to serve as a PC member for PETS 2027.
-- [2025.11] I will stay at CISPA as a postdoctoral researcher.
-- [2025.07] Our hateful illusions work has been accepted to ICCV 2025 (poster).
-- [2025.06] Our safety alignment work has been accepted to USENIX 2025!
-- [2025.06] Our UnsafeBench work has been accepted to CCS 2025!
-- [2025.05] I successfully passed my PhD defense and became Dr. Qu.
-- [2025.01] Two papers got accepted in [USENIX 2025](https://www.usenix.org/conference/usenixsecurity25). See you in Seattle!
-- [2024.02] Our paper titled "Prompt Stealing Attacks Against Text-to-Image Generation Models” got accepted in [USENIX 2024](https://www.usenix.org/conference/usenixsecurity24). See you in Philadelphia!
-- [2024.01] One paper titled “FAKEPCD: Fake Point Cloud Detection via Source Attribution” got accepted in [ACM ASIACCS 2024](https://asiaccs2024.sutd.edu.sg/). See you in Singapore!
-- [2023.05] One paper titled “Unsafe Diffusion: On the Generation of Unsafe Images and Hateful Memes From Text-To-Image Models” got accepted in [ACM CCS 2023](https://www.sigsac.org/ccs/CCS2023/)! See you in Copenhagen!
-- [2023.01] Our paper titled “Prompt Stealing Attacks Against Text-to-Image Generation Models” is online. This is the first study on prompt stealing attacks. You can read it [here](https://arxiv.org/abs/2302.09923)!
-- [2022.12] One paper titled “On the Evolution of (Hateful) Memes by Means of Multimodal Contrastive Learning” got accepted in [Oakland 2023](https://www.ieee-security.org/TC/SP2023/)!
-- [2022.11] I passed my PhD Qualifying Exam!
-- [2021.11] I joined CISPA to start my PhD!
+
+[View all news](/news/)

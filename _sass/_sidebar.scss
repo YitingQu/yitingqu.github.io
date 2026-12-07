@@ -158,6 +158,14 @@
   }
 }
 
+.profile-icon {
+  display: inline-block;
+  width: 1.25em;
+  height: 1em;
+  vertical-align: -0.12em;
+  fill: currentColor;
+}
+
 .author__urls {
   display: none;
   position: absolute;
