@@ -7,18 +7,18 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I am a postdoctoral researcher at [CISPA Helmholtz Center for Information Security](https://cispa.de/en). I earned my Ph.D. at CISPA in 2025, co-supervised by [Prof. Michael Backes](https://www.michaelbackes.org/en) and [Prof. Yang Zhang](https://yangzhangalmo.github.io/). I obtained my master’s degree from Shanghai Jiao Tong University in 2021 and my bachelor’s degree from Shandong University in 2018.
+I am an incoming Assistant Professor in the [School of Artificial Intelligence](https://sai.cuhk.edu.cn/en/node/41) at [The Chinese University of Hong Kong, Shenzhen](https://www.cuhk.edu.cn/en) (CUHK-Shenzhen). I was previously a postdoctoral researcher at [CISPA Helmholtz Center for Information Security](https://cispa.de/en). I earned my Ph.D. at CISPA in 2025, co-supervised by [Prof. Michael Backes](https://www.michaelbackes.org/en) and [Prof. Yang Zhang](https://yangzhangalmo.github.io/). I obtained my master’s degree from Shanghai Jiao Tong University in 2021 and my bachelor’s degree from Shandong University in 2018.
 
-My research focuses on **AI security and privacy**, with particular interests in  **generative AI safety** and **agentic AI security**. My work has been published at leading security conferences, including IEEE S&P, ACM CCS, and USENIX Security. It has been cited in government policy documents from [U.S. NIST](https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf#page=61), [Germany's BSI](https://arxiv.org/pdf/2406.04734v2#page=63), and [UK DSIT](https://arxiv.org/pdf/2412.05282v2#page=102). UnsafeBench has also been adopted by [Promptfoo](https://www.promptfoo.dev/docs/red-team/plugins/unsafebench/), [OpenAI](https://www.promptfoo.dev/about/)'s red-teaming platform. I serve on the program committees of USENIX Security, IEEE EuroS&P, and PETS.
+My research focuses on **AI security and privacy**, with particular interests in  **generative AI safety** and **agentic AI security**. My work has been published at leading security conferences, including IEEE S&P, ACM CCS, and USENIX Security. It has been cited in government policy documents from [U.S. NIST](https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf#page=61), [Germany's BSI](https://arxiv.org/pdf/2406.04734v2#page=63), and [UK DSIT](https://arxiv.org/pdf/2412.05282v2#page=102). UnsafeBench has also been adopted by [Promptfoo](https://www.promptfoo.dev/docs/red-team/plugins/unsafebench/), (a red-teaming platform under [OpenAI](https://www.promptfoo.dev/about/)). I serve on the program committees of USENIX Security, IEEE EuroS&P, and PETS.
 
-My previous work spans three directions:
+My previous work spans three directions on generative AI models and agentic systems:
 
-- **Harmful content and AI misuse:** [unsafe image generation](https://arxiv.org/abs/2305.13873) and hateful visual content.
-- **Model vulnerabilities and safety failures:** [prompt stealing](https://www.usenix.org/conference/usenixsecurity24/presentation/shen-xinyue) and [cross-modal safety gaps](https://www.usenix.org/system/files/usenixsecurity25-qu-yiting.pdf).
-- **Evaluation and media provenance:** [image-safety benchmarks](https://unsafebench.github.io/), [meme tracing](https://arxiv.org/abs/2610.19267), and synthetic media forensics.
+- **Understanding Safety Risks:** [unsafe image generation](https://arxiv.org/abs/2305.13873) and [AI-generated hateful visual content](https://arxiv.org/abs/2507.22617).
+- **Investigating Security Threats:** [prompt stealing](https://www.usenix.org/conference/usenixsecurity24/presentation/shen-xinyue) and [reasoning extraction attacks](https://arxiv.org/abs/2608.20055).
+- **Mitigating Harm from Synthetic Media** via [image safety benchmarks](https://unsafebench.github.io/) and [meme tracing](https://arxiv.org/abs/2610.19267).
 
 
-## Selected Publications
+## Selected Research
 
 <div class="selected-publications">
   <article class="selected-publication">
