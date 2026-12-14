@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Yiting Qu"
 title_separator          : "-"
 name                     : &name "Yiting Qu"
-description              : &description "Incoming Assistant Professor at The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen)"
+description              : &description "Incoming Assistant Professor in the School of Artificial Intelligence at The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen)"
 url                      : https://YitingQu.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "yitingqu.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : 
   avatar           : "YitingQu.png"
-  bio              : "Incoming Assistant Professor at The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen)"
+  bio              : "Incoming Assistant Professor in the School of Artificial Intelligence at The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen)"
   location         : "Saarbrücken, Germany"
   employer         :
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
