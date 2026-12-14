@@ -9,6 +9,10 @@ redirect_from:
 ---
 I am an incoming assistant professor in the [School of Artificial Intelligence](https://sai.cuhk.edu.cn/en) at [The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen)](https://www.cuhk.edu.cn/en). Previously, I was a postdoctoral researcher at [CISPA Helmholtz Center for Information Security](https://cispa.de/en). I earned my Ph.D. at CISPA in 2025, co-supervised by [Prof. Michael Backes](https://www.michaelbackes.org/en) and [Prof. Yang Zhang](https://yangzhangalmo.github.io/). I obtained my master’s degree from Shanghai Jiao Tong University in 2021 and my bachelor’s degree from Shandong University in 2018.
 
+<div class="notice--warning" style="font-size: 0.9em !important;">
+  <p><strong>I'm recruiting!</strong> I am looking for self-motivated <strong>research assistants (RAs), master's students, and Ph.D. students</strong> to work on AI security and privacy. Feel free to <a href="mailto:{{ site.author.email }}">reach out</a>!</p>
+</div>
+
 My research focuses on **AI security and privacy**, with particular interests in  **generative AI safety** and **agentic AI security**. My work has been published at leading security conferences, including IEEE S&P, ACM CCS, and USENIX Security. It has been cited in government policy documents from [U.S. NIST](https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf#page=61), [Germany's BSI](https://arxiv.org/pdf/2406.04734v2#page=63), and [UK DSIT](https://arxiv.org/pdf/2412.05282v2#page=102). UnsafeBench has also been adopted by [Promptfoo](https://www.promptfoo.dev/docs/red-team/plugins/unsafebench/), (a red-teaming platform under [OpenAI](https://www.promptfoo.dev/about/)). I serve on the program committees of USENIX Security, IEEE EuroS&P, and PETS.
 
 My previous work spans three directions on generative AI models and agentic systems:
